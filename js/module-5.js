@@ -131,3 +131,236 @@
 
 // console.log(checkPassword("qwerty")); // true
 // console.log(checkPassword("12345"));  // false
+
+/*Task-16*/
+// Створи функцію createBankAccount(initialBalance),
+// яка приймає початковий баланс банківського рахунку
+// та повертає внутрішню стрілочну функцію.
+//
+// Внутрішня функція повинна приймати два аргументи:
+// operation — тип операції;
+// amount — сума.
+//
+// Реалізуй такі операції:
+//
+// 1. 'deposit' — поповнює рахунок на вказану суму.
+// 2. 'withdraw' — знімає гроші, якщо достатньо коштів.
+// 3. 'balance' — повертає поточний баланс.
+//
+// Якщо коштів недостатньо, поверни:
+// 'Недостатньо коштів'.
+//
+// Якщо операція невідома, поверни:
+// 'Невідома операція'.
+//
+// Важливо:
+// - Використовуй Closure (замикання).
+// - Змінна balance повинна бути приватною.
+// - Баланс повинен зберігатися між викликами функції.
+// - Не використовуй глобальні змінні.
+//
+// Приклад використання:
+
+// const myAccount = createBankAccount(1000);
+
+// console.log(myAccount('balance'));      // 1000
+// console.log(myAccount('deposit', 500)); // 1500
+// console.log(myAccount('withdraw', 200));// 1300
+// console.log(myAccount('withdraw', 2000));
+// // 'Недостатньо коштів'
+
+// console.log(myAccount('balance'));      // 1300
+
+/*Task-17*/
+// Є масив гравців. Знайди імена гравців,
+// які набрали більше 1000 очок і мають рівень не нижче 10.
+// Поверни масив лише з їхніми іменами.
+
+// const players = [
+//   { name: 'Alex', score: 1500, level: 12 },
+//   { name: 'Mia', score: 800, level: 15 },
+//   { name: 'Max', score: 2000, level: 8 },
+//   { name: 'Luna', score: 1200, level: 10 }
+// ];
+
+// Очікуваний результат: ['Alex', 'Luna']
+
+/* Task-18 */
+// У масиві зберігаються учасники кулінарного конкурсу.
+// Знайди першого учасника, якому більше 30 років
+// і який приготував свою фірмову страву.
+
+// const participants = [
+//   { name: "John", age: 25, cookedDish: true },
+//   { name: "Sarah", age: 35, cookedDish: false },
+//   { name: "Mike", age: 42, cookedDish: true },
+//   { name: "Anna", age: 31, cookedDish: true },
+// ];
+
+// Очікуваний результат:
+// { name: 'Mike', age: 42, cookedDish: true }
+
+/*Task-19*/
+// Є список планет із рівнем кисню та температурою.
+// Перевір, чи всі планети придатні для висадки:
+// кисень має бути не менше 20,
+// температура — від -20 до 40 включно.
+
+// const planets = [
+//   { name: "Mars-2", oxygen: 25, temperature: 10 },
+//   { name: "Kepler-9", oxygen: 30, temperature: -5 },
+//   { name: "Nova-7", oxygen: 15, temperature: 20 },
+// ];
+
+// Очікуваний результат: false
+
+/* Task-20*/
+// У магазині канцелярії проходить акція «Купи один — отримай другий у подарунок».
+// На складі є певна кількість кожного товару.
+// Перевір, чи вистачить товарів, щоб до кожної покупки додати
+// ще один такий самий товар у подарунок.
+// Якщо кількість парна — поверни назву товару з повідомленням
+// "Gift available".
+// Якщо непарна — "Gift unavailable".
+// Поверни новий масив із результатами перевірки.
+
+// const products = [
+//   { name: "Notebook", quantity: 8 },
+//   { name: "Pen", quantity: 5 },
+//   { name: "Pencil", quantity: 12 },
+//   { name: "Eraser", quantity: 3 },
+//   { name: "Ruler", quantity: 10 }
+// ];
+
+// Очікуваний результат:
+// [
+//   "Notebook — Gift available",
+//   "Pen — Gift unavailable",
+//   "Pencil — Gift available",
+//   "Eraser — Gift unavailable",
+//   "Ruler — Gift available"
+// ]
+
+/* Task-21 */
+// Є список учасників туристичного походу.
+// Перевір, чи хоча б один учасник має запас їжі
+// більше ніж на 10 днів і має намет.
+
+// const tourists = [
+//   { name: "Tom", foodDays: 5, hasTent: true },
+//   { name: "Kate", foodDays: 15, hasTent: false },
+//   { name: "Nick", foodDays: 20, hasTent: true },
+// ];
+
+// Очікуваний результат: true
+
+/* Task-22 */
+// Є користувачі та масиви їхніх постів.
+// Для кожного користувача порахуй загальну кількість лайків.
+// Поверни масив об'єктів із ім'ям користувача та кількістю лайків.
+
+// const users = [
+//   {
+//     name: "Alex",
+//     posts: [{ likes: 10 }, { likes: 20 }, { likes: 5 }],
+//   },
+//   {
+//     name: "Mia",
+//     posts: [{ likes: 15 }, { likes: 25 }],
+//   },
+//   {
+//     name: "Max",
+//     posts: [{ likes: 7 }, { likes: 3 }],
+//   },
+// ];
+
+// Очікуваний результат:
+// [
+//   { name: 'Alex', totalLikes: 35 },
+//   { name: 'Mia', totalLikes: 40 },
+//   { name: 'Max', totalLikes: 10 }
+// ]
+
+/* Task-23 */
+// Є масив учасників конкурсу з їхніми балами.
+// Відсортуй учасників за кількістю балів від найбільшого до найменшого.
+// Якщо бали однакові — відсортуй їх за іменем в алфавітному порядку.
+// Поверни новий масив, не змінюючи початковий.
+
+// const participants = [
+//   { name: "Olivia", score: 85 },
+//   { name: "James", score: 95 },
+//   { name: "Emma", score: 95 },
+//   { name: "Liam", score: 78 },
+//   { name: "Sophia", score: 85 },
+// ];
+
+// Очікуваний результат:
+// [
+//   { name: "Emma", score: 95 },
+//   { name: "James", score: 95 },
+//   { name: "Olivia", score: 85 },
+//   { name: "Sophia", score: 85 },
+//   { name: "Liam", score: 78 }
+// ]
+
+/* Task-24 */
+// Є кілька заповідників, у кожному з яких живуть тварини.
+// Збери всіх тварин в один масив,
+// залиш тільки тих, чия вага більша за 50 кг,
+// і поверни масив їхніх імен.
+
+// const reserves = [
+//   {
+//     name: "Forest",
+//     animals: [
+//       { name: "Bear", weight: 150 },
+//       { name: "Fox", weight: 8 },
+//     ],
+//   },
+//   {
+//     name: "Savanna",
+//     animals: [
+//       { name: "Lion", weight: 190 },
+//       { name: "Monkey", weight: 12 },
+//     ],
+//   },
+//   {
+//     name: "Jungle",
+//     animals: [{ name: "Elephant", weight: 500 }],
+//   },
+// ];
+
+// Очікуваний результат:
+// ['Bear', 'Lion', 'Elephant']
+
+/* Task-25 */
+// Є список фільмів.
+// Відсортуй їх за рейтингом від найбільшого до найменшого.
+// Якщо рейтинги однакові — за роком випуску від старішого до новішого.
+
+// const movies = [
+//   { title: "Moon", rating: 8.5, year: 2020 },
+//   { title: "Star", rating: 9.1, year: 2018 },
+//   { title: "Dream", rating: 8.5, year: 2015 },
+//   { title: "Night", rating: 9.1, year: 2022 },
+// ];
+
+// Очікуваний порядок:
+// Star, Night, Dream, Moon
+
+/* Task-26 */
+// Є історія операцій у гаманці.
+// income — поповнення,
+// expense — витрати.
+// Порахуй, скільки грошей залишилося після всіх операцій.
+
+// const transactions = [
+//   { type: "income", amount: 1000 },
+//   { type: "expense", amount: 250 },
+//   { type: "income", amount: 500 },
+//   { type: "expense", amount: 100 },
+//   { type: "expense", amount: 300 },
+// ];
+
+// Очікуваний результат: 850
