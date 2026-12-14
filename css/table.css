@@ -1,0 +1,32 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #f0f0f0;
+}
+
+button {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #e8e8e8;
+}
+
+button:hover {
+  background: #d5d5d5;
+}
+
+.status {
+  color: #d97706;
+  font-weight: bold;
+}

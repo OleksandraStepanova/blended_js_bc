@@ -6,10 +6,12 @@
     <title>Document</title>
     <link rel="stylesheet" href="./css/main.css" />
   </head>
+
   <body>
     <div class="container">
       <!-- Task - 01 -->
       <h1 id="title">Базові операції з DOM</h1>
+
       <ul class="list">
         <li data-topic="navigation">
           <h3>Навігація по DOM</h3>
@@ -18,13 +20,15 @@
             дістатися до будь-яких елементів.
           </p>
         </li>
+
         <li data-topic="search">
           <h3>Пошук елементів</h3>
           <p>
-            Група методів elem.querySelector* - це сучасний стандарт для пошуку
+            Група методів elem.querySelector* — це сучасний стандарт для пошуку
             елементів.
           </p>
         </li>
+
         <li data-topic="props">
           <h3 class="completed">Властивості та атрибути</h3>
           <p>
@@ -33,6 +37,7 @@
             elem.setAttribute(name, value), elem.removeAttribute(name)
           </p>
         </li>
+
         <li data-topic="manipulation">
           <h3>Створення та видалення елементів</h3>
           <p>
@@ -46,45 +51,100 @@
       <!-- Task - 02 -->
 
       <!-- Task - 03 -->
-    
-    <h2>Наші товари</h1>
+      <h2>Наші товари</h2>
 
-    <ul class="product-list">
+      <ul class="product-list">
         <!-- Тут будуть створюватися товари -->
-    </ul>
+      </ul>
 
-        <!-- Task - 04 -->
-     <p class="task-title">Task 4</p>
-     <form class="contact-form js-contact-form">
-      <input
-        name="userName"
-        type="text"
-        class="contact-form-input js-username-input"
-        data-length="8"
-        placeholder="Your name"
-      />
-      <label class="js-policy-label">
+      <!-- Task - 04 -->
+      <p class="task-title">Task 4</p>
+
+      <form class="contact-form js-contact-form">
         <input
-          type="checkbox"
-          name="accept"
-          class="contact-form-checkbox js-policy-checkbox"
+          name="userName"
+          type="text"
+          class="contact-form-input js-username-input"
+          data-length="8"
+          placeholder="Your name"
         />
-        Я <span class="js-username-output">Anonymous</span> погоджуюсь із
-        політикою конфіденційності
-      </label>
-      <button type="submit" class="contact-form-btn js-contact-form-submit">
-        Відправити
-      </button>
-    </form>
-    
+
+        <label class="js-policy-label">
+          <input
+            type="checkbox"
+            name="accept"
+            class="contact-form-checkbox js-policy-checkbox"
+          />
+          Я
+          <span class="js-username-output">Anonymous</span>
+          погоджуюсь із політикою конфіденційності
+        </label>
+
+        <button type="submit" class="contact-form-btn js-contact-form-submit">
+          Відправити
+        </button>
+      </form>
+
       <!-- Task - 05 -->
-    <p class="task-title">Task 5</p>
+      <p class="task-title">Task 5</p>
+
       <div>
         <div class="box"></div>
-        <button class="js-decrease" id="decrease">Зменьшити</button>
+
+        <button class="js-decrease" id="decrease">Зменшити</button>
+
         <button class="js-increase" id="increase">Збільшити</button>
       </div>
-</div>
-    <script src="./js/module-7.js" type="module"></script>
+
+      <!-- Task - 06 -->
+      <p class="task-title">Task 6</p>
+
+      <h2>Оцінювання студентів</h2>
+
+      <table id="students">
+        <thead>
+          <tr>
+            <th>Студент</th>
+            <th>Оцінка</th>
+            <th>Статус</th>
+            <th>Дія</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Анна</td>
+            <td>85</td>
+            <td class="status">Очікує перевірки</td>
+            <td>
+              <button data-action="pass">Зарахувати</button>
+              <button data-action="fail">Відхилити</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Олег</td>
+            <td>45</td>
+            <td class="status">Очікує перевірки</td>
+            <td>
+              <button data-action="pass">Зарахувати</button>
+              <button data-action="fail">Відхилити</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Марія</td>
+            <td>92</td>
+            <td class="status">Очікує перевірки</td>
+            <td>
+              <button data-action="pass">Зарахувати</button>
+              <button data-action="fail">Відхилити</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="./js/module-8.js" type="module"></script>
   </body>
 </html>
